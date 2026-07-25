@@ -35,9 +35,13 @@ SAGE addresses this by combining multiple retrieval and reasoning strategies int
 
 ---
 
+# Addition of metrics and results on the basis of test scores and accuracy (imp): 
+1. need to test it on various amounts of pdfs and parsing details 
+---
+
 #  Core Capabilities
 
-### 📚 Multimodal Research Document Processing
+### Multimodal Research Document Processing
 
 Process collections of research papers and technical PDFs containing:
 
@@ -52,7 +56,7 @@ SAGE uses adaptive document processing to extract and organize heterogeneous PDF
 
 ---
 
-### 🔎 Hybrid Retrieval
+### Hybrid Retrieval
 
 Combines multiple retrieval strategies:
 
