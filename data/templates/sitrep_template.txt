@@ -1,0 +1,30 @@
+Type: SITREP
+Classification: EXERCISE - UNCLASSIFIED
+DTG: [Use scenario-provided DTG, otherwise Not Provided]
+From: [Not Provided unless supplied]
+To: [Not Provided unless supplied]
+Precedence: [Not Provided unless supplied]
+SUBJECT: [Concise subject derived only from supplied scenario]
+
+1. ENEMY
+- Activity explicitly supplied in the scenario
+
+2. FRIENDLY
+- Unit, location and mission only when supplied
+
+3. PERSONNEL
+- Authorized / Present / Effective / KIA / WIA / MIA
+- Use Not Provided for absent values
+
+4. LOGISTICS
+- Report only supplied quantities
+- Use Not Provided for absent values
+
+5. COMMUNICATIONS
+- Report only supplied status
+
+6. COMMANDER'S ASSESSMENT
+- Separate stated facts from assessment; human review required
+
+7. NEXT 24 HOURS
+- Use Not Provided unless the scenario contains a supported forecast

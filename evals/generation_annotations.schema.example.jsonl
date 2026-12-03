@@ -1,0 +1,1 @@
+{"run_id":"replace-with-run-id","inject_type":"INTREP","hallucination_absence":0.0,"doctrine_accuracy":0.0,"format_compliance":0.0,"relevance":0.0,"consistency":0.0,"deterministic_flags":["replace-with-observed-rule-or-empty-list"],"annotator":"human-reviewer","notes":"Replace all example values with actual review scores. Scores are in [0,1]."}

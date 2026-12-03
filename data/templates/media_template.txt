@@ -1,0 +1,24 @@
+Type: MEDIA
+Classification: EXERCISE - UNCLASSIFIED
+DTG: [Use scenario-provided DTG, otherwise Not Provided]
+From: [Not Provided unless supplied]
+To: [Not Provided unless supplied]
+SUBJECT: [Concise subject derived only from supplied scenario]
+
+1. SITUATION
+- State the request, allegation and deadline as supplied
+
+2. CLAIMS
+- Attribute unverified claims to their stated source
+- Do not present allegations as confirmed facts
+
+3. ANALYSIS
+- Evidence available and information gaps
+- Operational sensitivity requires human review
+
+4. IMPACT
+- Describe only scenario-supported impacts
+
+5. RECOMMENDED RESPONSE
+- Drafting and verification steps for exercise-controller review
+- No autonomous public release or authoritative statement

@@ -1,0 +1,24 @@
+Type: INTREP
+Classification: EXERCISE - UNCLASSIFIED
+DTG: [Use scenario-provided DTG, otherwise Not Provided]
+From: [Not Provided unless supplied]
+To: [Not Provided unless supplied]
+Precedence: [Not Provided unless supplied]
+SUBJECT: [Concise subject derived only from supplied scenario]
+
+1. SOURCE / SITUATION
+- Source and observation details
+- Location and time only when supplied
+- Source reliability / information credibility only when supplied
+
+2. ANALYSIS
+- Relevant observations and evidence
+- Distinguish fact from assessment
+
+3. ASSESSMENT
+- Confidence: HIGH / MEDIUM / LOW only when supportable
+- Information gaps: explicitly state unknowns
+
+4. RECOMMENDATIONS
+- Exercise-controller review items only
+- Do not generate real-world targeting or operational instructions

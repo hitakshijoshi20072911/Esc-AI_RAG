@@ -1,0 +1,17 @@
+# ESCAI engineering decision log
+
+| Decision | Why | Trade-off / revisit trigger |
+|---|---|---|
+| Preserve the notebook's research track separately from the runtime app | The paper compares four open-weight model families under RAG, QLoRA and hybrid conditions; the notebook app path uses a hosted Groq model. | A reproducibility branch can be added when the original PDFs, TEST24, training split, model revisions and outputs are available. |
+| Keep FastAPI + Streamlit | Reuses the existing app approach and makes the retrieval API independently testable. | Less custom UI polish than a separate React/Next frontend; do not add another frontend until there is a demonstrated need. |
+| Use direct BM25 + FAISS instead of a vector database service | The paper corpus is only about 1.7k chunks and the local index is easy to inspect and rebuild. | Reassess when multiple writers, online document updates or multi-instance serving are required. |
+| Use an artifact manifest with SHA-256 checksums | Chunk text, vectors and FAISS rows must remain aligned; a stale or mismatched artifact should fail at startup. | Checksum verification adds startup I/O, acceptable for this corpus scale. |
+| Use page-aware paragraph chunking | Avoids losing paragraph/heading boundaries and keeps each chunk's physical PDF page provenance explicit. | It intentionally differs from the paper's original index; chunk counts and rankings must be evaluated again. |
+| Add content hash to chunk IDs | Re-chunking the same PDF must not silently reuse old qrel IDs for changed text. | IDs change when chunk text changes; qrels then need re-review, which is preferable to stale labels. |
+| Normalize reranker relevance before MMR and use vector cosine for diversity | Raw cross-encoder logits and Jaccard similarity are not comparable scales. | Min-max normalization is query-relative, not a calibrated probability; it does not provide an evidence confidence threshold. |
+| Do not hard-code the notebook's reranker thresholds | Thresholds depend on model, corpus, chunking and query distribution. | Requires manually judged qrels before a defensible abstention threshold can be enabled. |
+| Keep example retrieval separate and deferred | Worked examples teach style, not facts; they can leak scenario-specific information into a new report. | Reintroduce only as an independently evaluated style corpus with no citation authority. |
+| Use SQLite for history and feedback | One-user/local demo needs low-friction persistence. | Single-instance only; the current history route is shared. Keep the UI private until authentication and per-user data isolation exist; use Postgres for multi-instance deployment. |
+| Start with CPU inference and a configurable model provider | Makes local setup predictable and keeps the LLM out of the user's GPU memory budget. | CPU reranking may be slower; benchmark before enabling CUDA or changing hosting size. |
+| Human review is mandatory; checks are deliberately labelled structural | Valid citation IDs and correct headings do not prove that claims are supported. | Claim-level citation entailment and expert review remain future evaluation work. |
+| Do not add LangGraph, Redis, Kubernetes or tracing platform in the first MVP | Current workflow is a linear retrieval → draft → validate pipeline. | Add stateful orchestration, workers or Phoenix/LangSmith only when the measured system needs retries, multi-step tool use or detailed trace analysis. |

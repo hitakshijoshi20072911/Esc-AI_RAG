@@ -1,0 +1,23 @@
+Type: CASREP
+Classification: EXERCISE - UNCLASSIFIED
+DTG: [Use scenario-provided DTG, otherwise Not Provided]
+From: [Not Provided unless supplied]
+To: [Not Provided unless supplied]
+Precedence: [Not Provided unless supplied]
+SUBJECT: [Concise subject derived only from supplied scenario]
+
+1. INCIDENT DETAILS
+- Time, location and incident type only when supplied
+
+2. CASUALTY SUMMARY
+- Report only casualty facts explicitly supplied
+- Do not infer identity, injury, severity, treatment or disposition
+
+3. EQUIPMENT DAMAGE
+- Report only supplied equipment details
+
+4. NOTIFICATION
+- Not Provided unless supplied
+
+5. INVESTIGATION
+- Distinguish confirmed facts from unresolved allegations
