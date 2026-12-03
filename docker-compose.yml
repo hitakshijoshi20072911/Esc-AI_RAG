@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    env_file: .env
+    environment:
+      ESCAI_INDEX_DIR: /app/data/indexes
+      ESCAI_DB_PATH: /app/data/escai.sqlite3
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8000:8000"
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    env_file: .env
+    environment:
+      ESCAI_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

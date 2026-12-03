@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Secrets / local settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local data and generated indexes: do not commit doctrine PDFs or user data by default
+data/doctrine_pdfs/*.pdf
+data/examples/*
+data/indexes/*
+data/*.sqlite3
+data/*.sqlite3-*
+data/*.db
+data/*.db-*
+data/generated/
+evals/*_report.json
+!data/doctrine_pdfs/.gitkeep
+!data/doctrine_pdfs/README.md
+!data/examples/.gitkeep
+!data/indexes/.gitkeep
+
+# Model caches and local outputs
+.cache/
+.huggingface/
+*.faiss
+*.npy
+*.jsonl
+!evals/retrieval_qrels.jsonl
+!evals/generation_annotations.jsonl
+!evals/*.schema.example.jsonl
+*.log
+.DS_Store
+Thumbs.db

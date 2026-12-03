@@ -1,0 +1,5 @@
+# Streamlit Community Cloud UI dependencies only.
+# The FastAPI service installs the [api,rag] extras from pyproject.toml.
+streamlit>=1.38,<2.0
+requests>=2.32,<3.0
+python-dotenv>=1.0,<2.0
